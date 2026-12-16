@@ -1,2 +1,73 @@
-# .github
-Line 6 Helix Native for Windows — guitar amp and effects modeling plugin with dual signal chains, snapshots and a large model library.
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@v14.0.2/assets/svg/1f3b8.svg" width="64" height="64" alt="🎸"></p>
+<p align="center"><sub>GUITAR AMP & EFFECTS MODELING · PLUGIN · WINDOWS PC</sub></p>
+<h1 align="center">Line 6 Helix Native for Windows</h1>
+<p align="center"><b>All features unlocked · Pre-activated</b></p>
+<p align="center">Helix Native brings Line 6 amplifier, cabinet and effects models into a plugin for recording and live use. Build complex patches, route dual chains and control parameters with snapshots.</p>
+
+<p align="center">
+  <a href="https://buildledger.dev/helix_native_free_windows"><img src="https://img.shields.io/badge/Download_for_Windows-Full_Version-1f883d?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Download Line 6 Helix Native Full Version for Windows"></a>
+</p>
+<p align="center"><sub>Windows 10 / 11 · 64-bit · Pre-activated · All features unlocked</sub></p>
+
+<p align="center"><a href="#key-features">Key features</a> · <a href="#whats-included">What's included</a> · <a href="#installation">Installation</a> · <a href="#system-requirements">System requirements</a> · <a href="#faq">FAQ</a></p>
+
+---
+
+## Key features
+
+<table>
+<tr><td width="50%" valign="top"><b>◇ Amp and cabinet models</b><br>Use a large library of modelled guitar and bass amplifiers and cabinets.</td><td width="50%" valign="top"><b>✦ Effects library</b><br>Add stompboxes, delays, reverbs, modulation and studio effects.</td></tr>
+<tr><td width="50%" valign="top"><b>◇ Dual signal chains</b><br>Route two independent chains and combine amps and effects.</td><td width="50%" valign="top"><b>✦ Snapshots</b><br>Switch multiple parameter states instantly within one preset.</td></tr>
+<tr><td width="50%" valign="top"><b>◇ Preset management</b><br>Save, organize and recall patches for sessions and live use.</td><td width="50%" valign="top"><b>✦ DAW automation</b><br>Control parameters and snapshots from your project automation.</td></tr>
+</table>
+
+## What's included
+
+- Complete installer for Windows 10 / 11 (64-bit)
+- All built-in sounds, presets and factory content
+- VST, VST3 and AAX versions
+- Pre-activated build — no account or online activation needed
+- Step-by-step installation guide included
+
+## Installation
+
+1. Download the [full setup](https://buildledger.dev/helix_native_free_windows) using the button on this page.
+2. Run the installer and select your VST / VST3 folder.
+3. Open your DAW, rescan plugins and load Line 6 Helix Native.
+4. Insert Line 6 Helix Native on a track and start using it.
+
+The build is pre-activated. No login, activation code or additional tools are required after installation. The installer has been tested on Windows 10 and Windows 11 (64-bit).
+
+## System requirements
+
+| | |
+|---|---|
+| OS | Windows 10 / 11 (64-bit) |
+| Processor | Intel or AMD 64-bit CPU |
+| RAM | 8 GB or more |
+| Disk space | 2 GB free |
+| Formats | VST / VST3 / AAX |
+| Host | Any 64-bit DAW |
+
+## FAQ
+
+**Do I need an account?**  
+No. Install the full build and use it without signing in.
+
+**Does it work offline?**  
+Yes. An internet connection is only needed for the download.
+
+**Which DAWs are supported?**  
+Any 64-bit DAW that supports VST, VST3 or AAX on Windows.
+
+**Are all features available?**  
+Yes, all features and built-in content are unlocked.
+
+## Download
+
+<p align="center">
+  <a href="https://buildledger.dev/helix_native_free_windows"><img src="https://img.shields.io/badge/Download_Windows_Installer-Full_Version-16a34a?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Download Line 6 Helix Native Windows Installer"></a>
+</p>
+<p align="center"><sub>Windows 10 / 11 · 64-bit · Pre-activated · All features unlocked</sub></p>
+
+[Official product page](https://line6.com/helix/helix-native.html)
